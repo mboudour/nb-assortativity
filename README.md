@@ -104,3 +104,7 @@ the memory-bound figure.
 | Yeast PPI | hyp/data/edges/bio-yeast.edges | 61cf2c6c55b90fa807da9cffdfcc986ab2c9c41f39f49be52554181ce8de4bc6 |
 | Human diseasome | hyp/data/edges/bio-diseasome.edges | c6f7e0846e0547b5eec989e0f8dff58f66acc4dd86c0af3e0c644981f6a4d80c |
 | Adjective--noun | hyp/data/edges/network datasets/adjnoun.gml.edges | e2a29f6a6393a55cce27c21280c22a8c9553e0ccbcd104b692e39f002913b2fb |
+
+## License
+
+MIT (see `LICENSE`). The data sets are not redistributed here; they remain under the terms of their original sources.
