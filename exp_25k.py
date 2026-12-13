@@ -1,12 +1,12 @@
 """2.5K null model: joint degree matrix preserved exactly (restricted swaps) and
 degree-class triangle counts T_k held close to their observed values by a
 Metropolis penalty, target  pi(G) ∝ exp(-beta * sum_k |T_k(G) - T_k^obs|),
-beta = 5 per incidence, on the restricted-swap state space,
+beta set by --beta (1, 2 and 5 are reported), on the restricted-swap state space,
 started at the observed graph.  T_k is the number of (vertex, triangle) incidences
 at vertices of degree k, so that c(k) = T_k / (n_k k (k-1) / 2) is the
 degree-dependent clustering spectrum (Orsini et al. 2015).
 B = 199 samples (2 chains x 100, burn-in 50 and thinning 5 proposals per edge).
-Usage: python3 exp_25k.py [name ...]   -> results/null25k.json
+Usage: python3 exp_25k.py --beta=<b> [name ...]   -> results/null25k_b<b>.json
 """
 import json, os, re, sys, time
 import numpy as np
@@ -16,7 +16,7 @@ from nbstats import core2_giant, to_arrays, profiles, build_chain_state, transit
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "results")
-BETA_ABS = 5.0
+BETA_ABS = 5.0   # overridden by --beta=<value>
 LAGS = list(range(2, 7))
 
 
@@ -114,7 +114,7 @@ def run(name, seed):
     Tstar = class_triangles(E, deg)
     beta = BETA_ABS
     pr = profiles(E, deg, 6)
-    samples, devs, overl, accs = [], [], [], []
+    samples, devs, overl, accs, cls_devs = [], [], [], [], []
     for c in range(2):
         st = build_chain_state(E, deg)
         T = Tstar.copy(); mark = np.zeros(n, dtype=np.int64); dT = np.zeros_like(T)
@@ -126,13 +126,17 @@ def run(name, seed):
             tot_acc += acc; tot_att += 5 * m
             samples.append(profiles(st["E"], deg, 6, observables=("degree",), srw=False)["nb"]["degree"])
             devs.append(float(np.abs(T - Tstar).sum() / max(1, Tstar.sum())))
+            big = Tstar >= 30
+            cls_devs.append(float(np.max(np.abs(T[big] - Tstar[big]) / Tstar[big])) if big.any() else 0.0)
             if s % 20 == 19:
                 assert np.array_equal(T, class_triangles(st["E"], deg)), "triangle bookkeeping error"
                 overl.append(edge_overlap(E, st["E"], n))
         accs.append(tot_acc / tot_att)
     S = np.array(samples[:199])
     inf = mc_inference(pr["nb"]["degree"], S, LAGS)
+    chain_means = [float(np.mean([x[2] for x in samples[:100]])), float(np.mean([x[2] for x in samples[100:]]))]
     res = dict(name=name, n=n, m=m, triangles=int(Tstar.sum() // 3), beta=beta, acceptance=accs,
+               max_class_rel_dev_mean=float(np.mean(cls_devs)), chain_means_nb2=chain_means,
                rel_dev_T_mean=float(np.mean(devs)), rel_dev_T_max=float(np.max(devs)), overlap=overl,
                delta=pr["delta"]["degree"], ker=pr["ker"]["degree"], inference=inf,
                null_delta_mean=(np.array(inf["null_mean"]) - np.array(pr["ker"]["degree"][2:])).tolist(),
@@ -144,7 +148,10 @@ def run(name, seed):
 
 
 if __name__ == "__main__":
-    path = os.path.join(RES, "null25k.json")
+    for a in list(sys.argv[1:]):
+        if a.startswith("--beta="):
+            BETA_ABS = float(a.split("=")[1]); sys.argv.remove(a)
+    path = os.path.join(RES, f"null25k_b{BETA_ABS:g}.json")
     out = json.load(open(path)) if os.path.exists(path) else {}
     names = sys.argv[1:] or [k for k in NETWORKS]
     for i, name in enumerate(NETWORKS):

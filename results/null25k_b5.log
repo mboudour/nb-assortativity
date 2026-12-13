@@ -1,0 +1,25 @@
+Les Mis\'erables     tri=467 dev(T) 0.0000 overlap 0.90 acc 0.01 delta [-0.122  0.085  0.022  0.012] null2.5K [-0.133  0.094  0.02   0.01 ] z [ 1.2 -0.6  0.6  0.7 -1.5] p_glob 0.405 0s
+Dolphins             tri=95 dev(T) 0.0000 overlap 0.56 acc 0.04 delta [0.006 0.029 0.037 0.036] null2.5K [0.01  0.031 0.01  0.014] z [-0.1 -0.1  2.1  2.6  3.3] p_glob 0.005 0s
+Jazz musicians       tri=17899 dev(T) 0.0000 overlap 1.00 acc 0.00 delta [0.022 0.045 0.036 0.032] null2.5K [0.021 0.045 0.036 0.032] z [1.9 1.  0.9 1.2 0.9] p_glob 0.170 1s
+College football     tri=810 dev(T) 0.0000 overlap 0.59 acc 0.01 delta [0.05  0.066 0.044 0.032] null2.5K [0.031 0.046 0.027 0.018] z [1.5 2.1 2.5 2.8 3.2] p_glob 0.005 0s
+Facebook ego (fb1)   tri=10618 dev(T) 0.0000 overlap 0.99 acc 0.00 delta [0.116 0.182 0.205 0.22 ] null2.5K [0.116 0.183 0.205 0.22 ] z [ 0.1 -0.2 -1.6 -0.2 -0.8] p_glob 0.265 1s
+skip (too large) Facebook ego (all)
+Political blogs      tri=101043 dev(T) 0.0000 overlap 0.94 acc 0.00 delta [ 0.027 -0.018  0.018 -0.006] null2.5K [ 0.02  -0.012  0.013 -0.003] z [ 4.5 -6.3  7.3 -7.3  7.2] p_glob 0.005 17s
+LastFM Asia          tri=40433 dev(T) 0.0000 overlap 0.71 acc 0.06 delta [0.074 0.086 0.071 0.064] null2.5K [0.074 0.084 0.06  0.051] z [-0.   1.8 13.5 15.1 19. ] p_glob 0.005 23s
+Twitch (ENGB)        tri=29266 dev(T) 0.0000 overlap 0.46 acc 0.10 delta [ 0.076 -0.027  0.044 -0.008] null2.5K [0.026 0.001 0.011 0.001] z [  6.2  -5.9  10.3 -11.1  19.1] p_glob 0.005 34s
+skip (too large) Deezer Europe
+skip (too large) Facebook pages
+skip (too large) GitHub developers
+Network science      tri=921 dev(T) 0.0000 overlap 0.93 acc 0.00 delta [0.072 0.191 0.092 0.093] null2.5K [0.075 0.194 0.094 0.092] z [-0.9 -1.  -1.   0.8 -0.9] p_glob 0.825 0s
+arXiv GR-QC          tri=47779 dev(T) 0.0000 overlap 0.92 acc 0.00 delta [0.085 0.154 0.183 0.211] null2.5K [0.084 0.154 0.183 0.21 ] z [0.6 0.2 0.6 0.5 0.4] p_glob 0.855 8s
+Cond-mat             tri=65743 dev(T) 0.0000 overlap 0.97 acc 0.00 delta [0.148 0.203 0.17  0.155] null2.5K [0.147 0.202 0.168 0.153] z [4.2 3.9 5.9 7.4 7.8] p_glob 0.005 39s
+Internet AS          tri=6584 dev(T) 0.0001 overlap 0.22 acc 0.15 delta [ 0.127 -0.024  0.161 -0.012] null2.5K [ 0.034 -0.     0.068 -0.018] z [ 6.  -2.4  9.3  1.5 13.6] p_glob 0.005 11s
+US power grid        tri=651 dev(T) 0.0000 overlap 0.18 acc 0.54 delta [0.184 0.223 0.188 0.185] null2.5K [0.119 0.164 0.102 0.09 ] z [ 8.6  9.  10.9 15.1 14.1] p_glob 0.005 2s
+/usr/local/lib/python3.13/site-packages/pygsp/graphs/graph.py:619: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  D = sparse.diags(self.dw)
+Minnesota roads      tri=53 dev(T) 0.0000 overlap 0.02 acc 0.90 delta [0.031 0.136 0.024 0.016] null2.5K [0.023 0.005 0.001 0.004] z [ 0.6 10.2  2.2  1.2  6.7] p_glob 0.005 1s
+C. elegans frontal   tri=639 dev(T) 0.0000 overlap 0.78 acc 0.01 delta [0.003 0.017 0.013 0.008] null2.5K [-0.02   0.009  0.005  0.003] z [3.5 2.3 5.  7.4 8.8] p_glob 0.005 0s
+C. elegans neural    tri=3241 dev(T) 0.0001 overlap 0.88 acc 0.00 delta [0.02  0.011 0.026 0.007] null2.5K [0.013 0.015 0.017 0.006] z [ 3.1 -3.6  4.9  3.1  5.7] p_glob 0.005 1s
+Yeast PPI            tri=206 dev(T) 0.0000 overlap 0.18 acc 0.37 delta [0.109 0.017 0.078 0.019] null2.5K [0.035 0.049 0.021 0.023] z [ 3.5 -2.   5.1 -0.5  3.9] p_glob 0.005 0s
+Human diseasome      tri=1360 dev(T) 0.0000 overlap 0.92 acc 0.00 delta [0.065 0.251 0.169 0.154] null2.5K [0.064 0.25  0.165 0.152] z [0.2 0.1 1.9 1.1 1.2] p_glob 0.140 0s
+Adjective--noun      tri=284 dev(T) 0.0000 overlap 0.46 acc 0.05 delta [-0.029 -0.002  0.003 -0.003] null2.5K [-0.032  0.003  0.    -0.   ] z [ 0.5 -0.8  0.8 -2.1  2. ] p_glob 0.135 0s

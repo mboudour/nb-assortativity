@@ -1,113 +1,117 @@
-  Les Mis\'erables: chain 0 done, acc 0.276, 0s
+  Les Mis\'erables: chain 0 done, acc 0.275, 0s
   Les Mis\'erables: chain 1 done, acc 0.275, 0s
-  Les Mis\'erables: chain 2 done, acc 0.275, 1s
+  Les Mis\'erables: chain 2 done, acc 0.274, 1s
   Les Mis\'erables: chain 3 done, acc 0.275, 1s
-Les Mis\'erables: n=59 m=236 delta=[-0.122  0.085  0.022  0.012  0.018] z=[-0.5  2.6  2.9  3.6  8. ] p_global=0.001 rhat_max=1.002 ac1=[ 0.01 -0.01  0.03 -0.01 -0.02] 1s
-skip Dolphins
+Les Mis\'erables: n=59 m=236 delta=[-0.122  0.085  0.022  0.012  0.018] z=[-0.5  2.6  2.8  3.7  7.8] p_global=0.001 rhat_max=1.003 ac1=[ 0.04 -0.05  0.02  0.   -0.06] 1s
+  Dolphins: chain 0 done, acc 0.586, 0s
+  Dolphins: chain 1 done, acc 0.583, 0s
+  Dolphins: chain 2 done, acc 0.583, 0s
+  Dolphins: chain 3 done, acc 0.584, 1s
+Dolphins: n=53 m=150 delta=[0.006 0.029 0.037 0.036 0.028] z=[ 1.7  1.9  4.7  8.6 12.6] p_global=0.001 rhat_max=1.001 ac1=[ 0.04  0.03 -0.04 -0.08  0.01] 1s
   Jazz musicians: chain 0 done, acc 0.350, 1s
   Jazz musicians: chain 1 done, acc 0.350, 2s
-  Jazz musicians: chain 2 done, acc 0.349, 2s
-  Jazz musicians: chain 3 done, acc 0.349, 3s
-Jazz musicians: n=193 m=2737 delta=[0.022 0.045 0.036 0.032 0.028] z=[ 16.3  35.8  61.7 109.6 189.6] p_global=0.001 rhat_max=1.001 ac1=[0.03 0.04 0.05 0.04 0.06] 3s
+  Jazz musicians: chain 2 done, acc 0.350, 3s
+  Jazz musicians: chain 3 done, acc 0.350, 4s
+Jazz musicians: n=193 m=2737 delta=[0.022 0.045 0.036 0.032 0.028] z=[ 15.5  35.5  61.2 107.6 188.3] p_global=0.001 rhat_max=1.001 ac1=[-0.05 -0.03 -0.04 -0.   -0.01] 4s
   College football: chain 0 done, acc 0.782, 0s
-  College football: chain 1 done, acc 0.782, 0s
-  College football: chain 2 done, acc 0.781, 1s
-  College football: chain 3 done, acc 0.781, 1s
-College football: n=115 m=613 delta=[0.05  0.066 0.044 0.032 0.024] z=[  5.4  13.3  28.4  62.9 143.5] p_global=0.001 rhat_max=1.000 ac1=[-0.02 -0.02 -0.05 -0.04 -0.01] 1s
-  Facebook ego (fb1): chain 0 done, acc 0.273, 0s
+  College football: chain 1 done, acc 0.782, 1s
+  College football: chain 2 done, acc 0.782, 1s
+  College football: chain 3 done, acc 0.782, 1s
+College football: n=115 m=613 delta=[0.05  0.066 0.044 0.032 0.024] z=[  5.7  14.3  27.8  63.1 153.6] p_global=0.001 rhat_max=1.000 ac1=[-0.06 -0.03 -0.01 -0.02 -0.05] 1s
+  Facebook ego (fb1): chain 0 done, acc 0.273, 1s
   Facebook ego (fb1): chain 1 done, acc 0.272, 1s
-  Facebook ego (fb1): chain 2 done, acc 0.272, 1s
-  Facebook ego (fb1): chain 3 done, acc 0.273, 2s
-Facebook ego (fb1): n=147 m=1691 delta=[0.116 0.182 0.205 0.22  0.226] z=[ 30.1  71.4 115.7 160.  211.1] p_global=0.001 rhat_max=1.000 ac1=[-0.02 -0.    0.   -0.01 -0.02] 2s
-  Facebook ego (all): chain 0 done, acc 0.685, 68s
-  Facebook ego (all): chain 1 done, acc 0.685, 139s
-  Facebook ego (all): chain 2 done, acc 0.685, 209s
-  Facebook ego (all): chain 3 done, acc 0.685, 274s
-Facebook ego (all): n=3964 m=88159 delta=[0.011 0.077 0.083 0.09  0.096] z=[  16.2  115.9  352.   806.5 1351. ] p_global=0.001 rhat_max=1.002 ac1=[-0.08 -0.03 -0.01 -0.01  0.01] 274s
+  Facebook ego (fb1): chain 2 done, acc 0.273, 2s
+  Facebook ego (fb1): chain 3 done, acc 0.272, 2s
+Facebook ego (fb1): n=147 m=1691 delta=[0.116 0.182 0.205 0.22  0.226] z=[ 30.1  72.8 114.9 160.5 212. ] p_global=0.001 rhat_max=1.003 ac1=[ 0.06 -0.03 -0.01 -0.01 -0.02] 2s
+  Facebook ego (all): chain 0 done, acc 0.685, 79s
+  Facebook ego (all): chain 1 done, acc 0.685, 151s
+  Facebook ego (all): chain 2 done, acc 0.685, 231s
+  Facebook ego (all): chain 3 done, acc 0.685, 300s
+Facebook ego (all): n=3964 m=88159 delta=[0.011 0.077 0.083 0.09  0.096] z=[  15.9  115.7  340.6  797.5 1320.9] p_global=0.001 rhat_max=1.000 ac1=[0.03 0.03 0.02 0.02 0.04] 300s
   Political blogs: chain 0 done, acc 0.481, 10s
   Political blogs: chain 1 done, acc 0.481, 20s
-  Political blogs: chain 2 done, acc 0.481, 29s
-  Political blogs: chain 3 done, acc 0.481, 37s
-Political blogs: n=1084 m=16576 delta=[ 0.027 -0.018  0.018 -0.006  0.006] z=[ 18.6 -20.1  42.  -36.6  94.1] p_global=0.001 rhat_max=1.003 ac1=[-0.   -0.04 -0.03 -0.02 -0.02] 37s
-  LastFM Asia: chain 0 done, acc 0.874, 22s
-  LastFM Asia: chain 1 done, acc 0.874, 44s
-  LastFM Asia: chain 2 done, acc 0.874, 67s
-  LastFM Asia: chain 3 done, acc 0.874, 90s
-LastFM Asia: n=5696 m=25878 delta=[0.074 0.086 0.071 0.064 0.057] z=[ 32.1  72.2 133.7 259.3 528.3] p_global=0.001 rhat_max=1.008 ac1=[-0.05 -0.04  0.05  0.01 -0.02] 90s
-  Twitch (ENGB): chain 0 done, acc 0.791, 31s
-  Twitch (ENGB): chain 1 done, acc 0.791, 61s
-  Twitch (ENGB): chain 2 done, acc 0.791, 94s
-  Twitch (ENGB): chain 3 done, acc 0.791, 124s
-Twitch (ENGB): n=5905 m=34103 delta=[ 0.076 -0.027  0.044 -0.008  0.015] z=[ 30.8 -20.7  80.5 -41.4 192. ] p_global=0.001 rhat_max=1.001 ac1=[-0.    0.02  0.01  0.05  0.01] 124s
-  Deezer Europe: chain 0 done, acc 0.973, 81s
-  Deezer Europe: chain 1 done, acc 0.973, 160s
-  Deezer Europe: chain 2 done, acc 0.973, 239s
-  Deezer Europe: chain 3 done, acc 0.973, 315s
-Deezer Europe: n=21884 m=86355 delta=[0.087 0.078 0.061 0.048 0.04 ] z=[ 67.7 109.  168.3 260.7 461.9] p_global=0.001 rhat_max=1.002 ac1=[-0.05  0.    0.02 -0.01  0.01] 315s
-  Facebook pages: chain 0 done, acc 0.883, 201s
-  Facebook pages: chain 1 done, acc 0.883, 388s
-  Facebook pages: chain 2 done, acc 0.883, 581s
-  Facebook pages: chain 3 done, acc 0.883, 774s
-Facebook pages: n=19541 m=167894 delta=[0.175 0.141 0.15  0.138 0.132] z=[ 391.9  683.2 1449.  2721.6 5244.3] p_global=0.001 rhat_max=1.001 ac1=[-0.04 -0.01  0.    0.   -0.01] 774s
-  GitHub developers: chain 0 done, acc 0.738, 490s
-  GitHub developers: chain 1 done, acc 0.738, 942s
-  GitHub developers: chain 2 done, acc 0.738, 1428s
-  GitHub developers: chain 3 done, acc 0.738, 1867s
-GitHub developers: n=32464 m=283767 delta=[-0.004 -0.008  0.01  -0.004  0.004] z=[  25.   -26.1   89.9 -107.5  299.5] p_global=0.001 rhat_max=1.002 ac1=[ 0.02  0.    0.01 -0.   -0.02] 1867s
+  Political blogs: chain 2 done, acc 0.481, 30s
+  Political blogs: chain 3 done, acc 0.481, 41s
+Political blogs: n=1084 m=16576 delta=[ 0.027 -0.018  0.018 -0.006  0.006] z=[ 18.3 -20.   41.6 -36.6  94.8] p_global=0.001 rhat_max=0.999 ac1=[0.03 0.03 0.02 0.02 0.02] 41s
+  LastFM Asia: chain 0 done, acc 0.874, 25s
+  LastFM Asia: chain 1 done, acc 0.874, 51s
+  LastFM Asia: chain 2 done, acc 0.874, 78s
+  LastFM Asia: chain 3 done, acc 0.874, 103s
+LastFM Asia: n=5696 m=25878 delta=[0.074 0.086 0.071 0.064 0.057] z=[ 31.6  75.7 129.8 258.9 526. ] p_global=0.001 rhat_max=1.002 ac1=[-0.01 -0.02  0.04  0.03 -0.  ] 103s
+  Twitch (ENGB): chain 0 done, acc 0.791, 38s
+  Twitch (ENGB): chain 1 done, acc 0.791, 73s
+  Twitch (ENGB): chain 2 done, acc 0.791, 110s
+  Twitch (ENGB): chain 3 done, acc 0.791, 147s
+Twitch (ENGB): n=5905 m=34103 delta=[ 0.076 -0.027  0.044 -0.008  0.015] z=[ 30.1 -20.7  78.2 -40.7 193.9] p_global=0.001 rhat_max=1.001 ac1=[-0.01 -0.01 -0.07 -0.06 -0.07] 147s
+  Deezer Europe: chain 0 done, acc 0.973, 96s
+  Deezer Europe: chain 1 done, acc 0.973, 191s
+  Deezer Europe: chain 2 done, acc 0.973, 286s
+  Deezer Europe: chain 3 done, acc 0.973, 377s
+Deezer Europe: n=21884 m=86355 delta=[0.087 0.078 0.061 0.048 0.04 ] z=[ 70.3 108.3 164.9 266.7 448.2] p_global=0.001 rhat_max=1.001 ac1=[-0.    0.06  0.04  0.06 -0.04] 377s
+  Facebook pages: chain 0 done, acc 0.883, 212s
+  Facebook pages: chain 1 done, acc 0.883, 412s
+  Facebook pages: chain 2 done, acc 0.883, 621s
+  Facebook pages: chain 3 done, acc 0.883, 813s
+Facebook pages: n=19541 m=167894 delta=[0.175 0.141 0.15  0.138 0.132] z=[ 379.9  684.6 1472.  2740.4 5125.3] p_global=0.001 rhat_max=1.000 ac1=[-0.07  0.    0.01  0.04  0.06] 813s
+  GitHub developers: chain 0 done, acc 0.738, 514s
+  GitHub developers: chain 1 done, acc 0.738, 954s
+  GitHub developers: chain 2 done, acc 0.738, 1427s
+  GitHub developers: chain 3 done, acc 0.738, 1905s
+GitHub developers: n=32464 m=283767 delta=[-0.004 -0.008  0.01  -0.004  0.004] z=[ 25.4 -24.8  82.6 -97.9 278.6] p_global=0.001 rhat_max=1.001 ac1=[ 0.02 -0.   -0.02 -0.05 -0.  ] 1905s
   Network science: chain 0 done, acc 0.803, 1s
-  Network science: chain 1 done, acc 0.803, 2s
-  Network science: chain 2 done, acc 0.803, 3s
-  Network science: chain 3 done, acc 0.803, 3s
-Network science: n=352 m=887 delta=[0.072 0.191 0.092 0.093 0.096] z=[ 5.4 16.7 14.4 26.3 47.5] p_global=0.001 rhat_max=1.002 ac1=[-0.02 -0.   -0.    0.   -0.03] 3s
-  arXiv GR-QC: chain 0 done, acc 0.739, 9s
-  arXiv GR-QC: chain 1 done, acc 0.739, 17s
-  arXiv GR-QC: chain 2 done, acc 0.739, 26s
-  arXiv GR-QC: chain 3 done, acc 0.739, 36s
-arXiv GR-QC: n=3413 m=12677 delta=[0.085 0.154 0.183 0.211 0.233] z=[ 58.4 100.2 115.2 132.1 149.1] p_global=0.001 rhat_max=1.000 ac1=[0.02 0.05 0.06 0.05 0.06] 36s
-  Cond-mat: chain 0 done, acc 0.964, 38s
+  Network science: chain 1 done, acc 0.803, 1s
+  Network science: chain 2 done, acc 0.803, 2s
+  Network science: chain 3 done, acc 0.803, 2s
+Network science: n=352 m=887 delta=[0.072 0.191 0.092 0.093 0.096] z=[ 5.3 16.4 14.9 26.5 46.9] p_global=0.001 rhat_max=1.005 ac1=[-0.07  0.04 -0.01  0.   -0.01] 2s
+  arXiv GR-QC: chain 0 done, acc 0.739, 10s
+  arXiv GR-QC: chain 1 done, acc 0.739, 20s
+  arXiv GR-QC: chain 2 done, acc 0.739, 29s
+  arXiv GR-QC: chain 3 done, acc 0.740, 38s
+arXiv GR-QC: n=3413 m=12677 delta=[0.085 0.154 0.183 0.211 0.233] z=[ 62.2 106.7 122.1 139.8 156. ] p_global=0.001 rhat_max=0.999 ac1=[0.04 0.03 0.01 0.02 0.02] 38s
+  Cond-mat: chain 0 done, acc 0.964, 37s
   Cond-mat: chain 1 done, acc 0.964, 74s
-  Cond-mat: chain 2 done, acc 0.964, 110s
-  Cond-mat: chain 3 done, acc 0.964, 149s
-Cond-mat: n=12459 m=43217 delta=[0.148 0.203 0.17  0.155 0.145] z=[  93.7  215.4  334.5  591.2 1095.2] p_global=0.001 rhat_max=1.002 ac1=[-0.04 -0.03 -0.08 -0.03 -0.05] 149s
+  Cond-mat: chain 2 done, acc 0.964, 119s
+  Cond-mat: chain 3 done, acc 0.964, 157s
+Cond-mat: n=12459 m=43217 delta=[0.148 0.203 0.17  0.155 0.145] z=[  99.3  224.4  337.   588.7 1069.9] p_global=0.001 rhat_max=1.003 ac1=[-0.03 -0.06 -0.06 -0.04 -0.02] 157s
   Internet AS: chain 0 done, acc 0.597, 15s
-  Internet AS: chain 1 done, acc 0.598, 30s
-  Internet AS: chain 2 done, acc 0.598, 45s
-  Internet AS: chain 3 done, acc 0.598, 60s
-Internet AS: n=4023 m=10121 delta=[ 0.127 -0.024  0.161 -0.012  0.096] z=[ 30.1  -8.5  59.4 -11.1  99.8] p_global=0.001 rhat_max=1.008 ac1=[ 0.   -0.02  0.03  0.   -0.01] 60s
+  Internet AS: chain 1 done, acc 0.598, 29s
+  Internet AS: chain 2 done, acc 0.598, 44s
+  Internet AS: chain 3 done, acc 0.598, 58s
+Internet AS: n=4023 m=10121 delta=[ 0.127 -0.024  0.161 -0.012  0.096] z=[ 30.8  -8.5  57.8 -11.   99.2] p_global=0.001 rhat_max=1.002 ac1=[-0.03  0.01 -0.03 -0.05 -0.01] 58s
   US power grid: chain 0 done, acc 0.985, 2s
   US power grid: chain 1 done, acc 0.985, 4s
   US power grid: chain 2 done, acc 0.985, 6s
   US power grid: chain 3 done, acc 0.985, 8s
-US power grid: n=3353 m=5006 delta=[0.184 0.223 0.188 0.185 0.172] z=[18.1 26.7 28.7 37.5 47.9] p_global=0.001 rhat_max=1.004 ac1=[-0.02  0.01  0.02  0.01 -0.01] 8s
+US power grid: n=3353 m=5006 delta=[0.184 0.223 0.188 0.185 0.172] z=[17.5 27.9 29.8 38.  46.2] p_global=0.001 rhat_max=1.002 ac1=[ 0.02  0.   -0.01 -0.04  0.01] 8s
 /usr/local/lib/python3.13/site-packages/pygsp/graphs/graph.py:619: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
   D = sparse.diags(self.dw)
   Minnesota roads: chain 0 done, acc 0.996, 2s
-  Minnesota roads: chain 1 done, acc 0.996, 3s
-  Minnesota roads: chain 2 done, acc 0.996, 4s
-  Minnesota roads: chain 3 done, acc 0.996, 5s
-Minnesota roads: n=2500 m=3162 delta=[0.031 0.136 0.024 0.016 0.05 ] z=[ 2.1 10.4  2.2  1.7  6.6] p_global=0.001 rhat_max=1.002 ac1=[ 0.01  0.05  0.   -0.05  0.01] 5s
-  C. elegans frontal: chain 0 done, acc 0.572, 0s
-  C. elegans frontal: chain 1 done, acc 0.572, 1s
+  Minnesota roads: chain 1 done, acc 0.996, 4s
+  Minnesota roads: chain 2 done, acc 0.996, 5s
+  Minnesota roads: chain 3 done, acc 0.996, 6s
+Minnesota roads: n=2500 m=3162 delta=[0.031 0.136 0.024 0.016 0.05 ] z=[ 2.  10.1  2.2  1.8  6.8] p_global=0.001 rhat_max=1.000 ac1=[-0.03 -0.   -0.    0.03  0.04] 6s
+  C. elegans frontal: chain 0 done, acc 0.571, 0s
+  C. elegans frontal: chain 1 done, acc 0.571, 1s
   C. elegans frontal: chain 2 done, acc 0.572, 1s
   C. elegans frontal: chain 3 done, acc 0.572, 1s
-C. elegans frontal: n=127 m=683 delta=[0.003 0.017 0.013 0.008 0.005] z=[ 3.3  4.7 10.9 18.6 34.2] p_global=0.001 rhat_max=1.002 ac1=[ 0.02 -0.03  0.03  0.08 -0.  ] 1s
+C. elegans frontal: n=127 m=683 delta=[0.003 0.017 0.013 0.008 0.005] z=[ 3.4  4.8 11.3 18.5 34.4] p_global=0.001 rhat_max=1.005 ac1=[-0.06 -0.05 -0.03  0.04 -0.01] 1s
   C. elegans neural: chain 0 done, acc 0.568, 1s
   C. elegans neural: chain 1 done, acc 0.568, 2s
-  C. elegans neural: chain 2 done, acc 0.569, 3s
-  C. elegans neural: chain 3 done, acc 0.568, 4s
-C. elegans neural: n=282 m=2133 delta=[0.02  0.011 0.026 0.007 0.01 ] z=[1.270e+01 1.000e-01 3.940e+01 3.630e+01 1.801e+02] p_global=0.001 rhat_max=1.001 ac1=[-0.02 -0.01  0.   -0.01 -0.02] 4s
+  C. elegans neural: chain 2 done, acc 0.568, 3s
+  C. elegans neural: chain 3 done, acc 0.569, 4s
+C. elegans neural: n=282 m=2133 delta=[0.02  0.011 0.026 0.007 0.01 ] z=[ 13.4   0.   38.4  36.4 179.5] p_global=0.001 rhat_max=1.002 ac1=[ 0.03 -0.02 -0.07 -0.05 -0.02] 4s
   Yeast PPI: chain 0 done, acc 0.878, 1s
   Yeast PPI: chain 1 done, acc 0.878, 2s
-  Yeast PPI: chain 2 done, acc 0.878, 3s
-  Yeast PPI: chain 3 done, acc 0.878, 4s
-Yeast PPI: n=594 m=1084 delta=[0.109 0.017 0.078 0.019 0.036] z=[5.7 1.  7.9 2.9 8.3] p_global=0.001 rhat_max=1.000 ac1=[-0.    0.01  0.02 -0.02  0.01] 4s
-  Human diseasome: chain 0 done, acc 0.763, 1s
-  Human diseasome: chain 1 done, acc 0.763, 2s
-  Human diseasome: chain 2 done, acc 0.763, 2s
-  Human diseasome: chain 3 done, acc 0.763, 3s
-Human diseasome: n=420 m=1092 delta=[0.065 0.251 0.169 0.154 0.172] z=[ 7.7 28.  29.7 44.3 77.8] p_global=0.001 rhat_max=1.001 ac1=[-0.04 -0.    0.02  0.03  0.01] 3s
-  Adjective--noun: chain 0 done, acc 0.502, 0s
+  Yeast PPI: chain 2 done, acc 0.878, 2s
+  Yeast PPI: chain 3 done, acc 0.878, 3s
+Yeast PPI: n=594 m=1084 delta=[0.109 0.017 0.078 0.019 0.036] z=[5.5 0.9 8.2 3.  8.2] p_global=0.001 rhat_max=1.004 ac1=[ 0.07 -0.01 -0.01  0.01  0.07] 3s
+  Human diseasome: chain 0 done, acc 0.762, 1s
+  Human diseasome: chain 1 done, acc 0.762, 2s
+  Human diseasome: chain 2 done, acc 0.762, 2s
+  Human diseasome: chain 3 done, acc 0.762, 3s
+Human diseasome: n=420 m=1092 delta=[0.065 0.251 0.169 0.154 0.172] z=[ 7.7 29.  30.3 43.9 81.9] p_global=0.001 rhat_max=1.004 ac1=[-0.    0.    0.01 -0.04 -0.04] 3s
+  Adjective--noun: chain 0 done, acc 0.501, 0s
   Adjective--noun: chain 1 done, acc 0.502, 0s
-  Adjective--noun: chain 2 done, acc 0.501, 1s
+  Adjective--noun: chain 2 done, acc 0.502, 1s
   Adjective--noun: chain 3 done, acc 0.501, 1s
-Adjective--noun: n=102 m=415 delta=[-0.029 -0.002  0.003 -0.003  0.001] z=[ 2.  -1.9  1.2 -2.   2. ] p_global=0.167 rhat_max=1.000 ac1=[ 0.03  0.04  0.02 -0.04  0.  ] 1s
+Adjective--noun: n=102 m=415 delta=[-0.029 -0.002  0.003 -0.003  0.001] z=[ 2.  -1.9  1.1 -2.   2.1] p_global=0.154 rhat_max=1.003 ac1=[ 0.02  0.01 -0.01  0.04  0.03] 1s

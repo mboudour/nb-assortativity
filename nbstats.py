@@ -327,13 +327,15 @@ def _run_chain(E, deg, ptr, nbr, slot, cls_list, cls_start, cls_end, attempts, s
 
 
 class SwapChain:
-    """Restricted-swap chain.  With independent_streams=False (the setting used for
-    all reported results) consecutive calls reseed with seed+1, seed+2, ..., so the
-    streams of chains with consecutive base seeds overlap with an offset.  With
-    independent_streams=True every call draws its seed from a numpy SeedSequence
-    spawned from the base seed, which gives statistically independent chains."""
+    """Restricted-swap chain.  With independent_streams=True (default; used for all
+    reported results) every call draws its seed from a numpy SeedSequence spawned
+    from the chain's base seed, so chains with different base seeds have
+    statistically independent streams.  independent_streams=False reproduces the
+    first-round runs (archived in results/archive_v1), in which consecutive calls
+    reseeded with seed+1, seed+2, ..., so chains with consecutive base seeds shared
+    streams with an offset."""
 
-    def __init__(self, E, deg, seed, independent_streams=False):
+    def __init__(self, E, deg, seed, independent_streams=True):
         self.st = build_chain_state(E, deg)
         self.seed = int(seed)
         self.attempts = 0
@@ -396,21 +398,40 @@ def transitivity(E, n):
 # Monte Carlo inference
 # ----------------------------------------------------------------------------
 def mc_inference(obs, null, lags):
-    """obs: array over lags; null: (B, lags).  Returns per-lag null mean, sd,
-    descriptive z, two-sided plus-one Monte Carlo p-values (|x - mean_null|),
-    and a global max-|z| test with its simultaneous 95% envelope multiplier."""
+    """obs: array over lags; null: (B, lags).
+
+    Descriptive: null mean, null sd, z = (obs - null mean) / null sd.
+    Tests (primary, 'symmetric'): the observed graph and the B null graphs are
+    pooled; centre and scale are computed from all B+1 values, and the same score
+    |x - centre| / scale is applied to every member, so that under exchangeability
+    the observed score is a uniform draw from the B+1 scores.  Lag-wise p-values and
+    the global max-over-lags statistic T are ranks among the B+1 scores.  The
+    plug-in versions (centre and scale from the null graphs only) are also returned
+    for comparison under the key 'plugin'."""
     obs = np.asarray(obs)[lags]
     X = np.asarray(null)[:, lags]
     B = X.shape[0]
     mu = X.mean(0); sd = X.std(0, ddof=1)
     sd_safe = np.where(sd > 0, sd, np.inf)
     z = (obs - mu) / sd_safe
-    p = (1 + np.sum(np.abs(X - mu) >= np.abs(obs - mu) - 1e-15, axis=0)) / (B + 1)
+    # symmetric scoring
+    Z = np.vstack([obs[None, :], X])
+    muP = Z.mean(0); sdP = Z.std(0, ddof=1); sdP = np.where(sdP > 0, sdP, np.inf)
+    S = np.abs(Z - muP) / sdP
+    p = np.sum(S >= S[0] - 1e-12, axis=0) / (B + 1)
+    T = S.max(1)
+    p_global = float(np.sum(T >= T[0] - 1e-12) / (B + 1))
+    # simultaneous envelope: 95% quantile of the null graphs' max-over-lags scores,
+    # each scaled by the null mean and s.d. (descriptive; the tests use the pooled scores)
+    c95 = None
+    # plug-in (first-round) versions
+    pp = (1 + np.sum(np.abs(X - mu) >= np.abs(obs - mu) - 1e-15, axis=0)) / (B + 1)
     Zn = np.abs((X - mu) / sd_safe).max(1)
     Tobs = float(np.abs(z).max())
-    p_global = (1 + np.sum(Zn >= Tobs - 1e-12)) / (B + 1)
+    pg_plug = (1 + np.sum(Zn >= Tobs - 1e-12)) / (B + 1)
     c95 = float(np.quantile(Zn, 0.95))
     return dict(null_mean=mu.tolist(), null_sd=sd.tolist(), z=z.tolist(), p=p.tolist(),
-                T_global=Tobs, p_global=float(p_global), c95=c95, B=int(B),
+                T_global=Tobs, T_sym=float(T[0]), p_global=p_global, c95=c95, B=int(B),
                 q025=np.quantile(X, 0.025, axis=0).tolist(),
-                q975=np.quantile(X, 0.975, axis=0).tolist())
+                q975=np.quantile(X, 0.975, axis=0).tolist(),
+                plugin=dict(p=pp.tolist(), p_global=float(pg_plug), c95=float(np.quantile(Zn, 0.95))))

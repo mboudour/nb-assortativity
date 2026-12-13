@@ -1,8 +1,8 @@
-Internet AS          top10% k*=661 hubs=2 mass=0.09 lag2 obs 0.180 K 0.154 null 0.081±0.007  lag4 obs 0.202 K 0.111  lag3 obs 0.051 K 0.058 null 0.066
-Internet AS          top25% k*=104 hubs=17 mass=0.25 lag2 obs 0.521 K 0.359 null 0.339±0.006  lag4 obs 0.409 K 0.281  lag3 obs 0.156 K 0.185 null 0.195
+Internet AS          top10% k*=661 hubs=2 mass=0.09 lag2 obs 0.180 K 0.154 null 0.082±0.007  lag4 obs 0.202 K 0.111  lag3 obs 0.051 K 0.058 null 0.066
+Internet AS          top25% k*=104 hubs=17 mass=0.25 lag2 obs 0.521 K 0.359 null 0.338±0.006  lag4 obs 0.409 K 0.281  lag3 obs 0.156 K 0.185 null 0.194
 Internet AS          top50% k*=10 hubs=234 mass=0.49 lag2 obs 0.666 K 0.631 null 0.628±0.002  lag4 obs 0.580 K 0.540  lag3 obs 0.384 K 0.415 null 0.419
-Twitch (ENGB)        top10% k*=145 hubs=25 mass=0.10 lag2 obs 0.207 K 0.127 null 0.120±0.003  lag4 obs 0.137 K 0.098  lag3 obs 0.079 K 0.092 null 0.093
-Twitch (ENGB)        top25% k*=51 hubs=163 mass=0.25 lag2 obs 0.357 K 0.274 null 0.271±0.002  lag4 obs 0.283 K 0.250  lag3 obs 0.219 K 0.242 null 0.243
+Twitch (ENGB)        top10% k*=145 hubs=25 mass=0.10 lag2 obs 0.207 K 0.127 null 0.121±0.002  lag4 obs 0.137 K 0.098  lag3 obs 0.079 K 0.092 null 0.093
+Twitch (ENGB)        top25% k*=51 hubs=163 mass=0.25 lag2 obs 0.357 K 0.274 null 0.272±0.002  lag4 obs 0.283 K 0.250  lag3 obs 0.219 K 0.242 null 0.243
 Twitch (ENGB)        top50% k*=21 hubs=728 mass=0.50 lag2 obs 0.562 K 0.517 null 0.516±0.001  lag4 obs 0.516 K 0.497  lag3 obs 0.483 K 0.494 null 0.494
 GitHub developers    top10% k*=758 hubs=31 mass=0.10 lag2 obs 0.165 K 0.136 null 0.128±0.001  lag4 obs 0.117 K 0.102  lag3 obs 0.081 K 0.092 null 0.093
 GitHub developers    top25% k*=145 hubs=348 mass=0.25 lag2 obs 0.353 K 0.292 null 0.290±0.000  lag4 obs 0.282 K 0.253  lag3 obs 0.214 K 0.238 null 0.239
@@ -10,6 +10,6 @@ GitHub developers    top50% k*=43 hubs=2347 mass=0.50 lag2 obs 0.560 K 0.524 nul
 Political blogs      top10% k*=171 hubs=14 mass=0.10 lag2 obs 0.138 K 0.137 null 0.126±0.002  lag4 obs 0.112 K 0.103  lag3 obs 0.085 K 0.092 null 0.093
 Political blogs      top25% k*=105 hubs=52 mass=0.25 lag2 obs 0.293 K 0.280 null 0.274±0.001  lag4 obs 0.257 K 0.249  lag3 obs 0.227 K 0.236 null 0.238
 Political blogs      top50% k*=67 hubs=151 mass=0.49 lag2 obs 0.537 K 0.519 null 0.516±0.001  lag4 obs 0.503 K 0.494  lag3 obs 0.481 K 0.485 null 0.486
-Yeast PPI            top10% k*=13 hubs=12 mass=0.09 lag2 obs 0.120 K 0.105 null 0.092±0.021  lag4 obs 0.139 K 0.091  lag3 obs 0.098 K 0.089 null 0.091
-Yeast PPI            top25% k*=8 hubs=37 mass=0.20 lag2 obs 0.295 K 0.214 null 0.203±0.018  lag4 obs 0.260 K 0.199  lag3 obs 0.231 K 0.197 null 0.199
-Yeast PPI            top50% k*=5 hubs=130 mass=0.44 lag2 obs 0.524 K 0.456 null 0.449±0.012  lag4 obs 0.491 K 0.445  lag3 obs 0.487 K 0.445 null 0.444
+Yeast PPI            top10% k*=13 hubs=12 mass=0.09 lag2 obs 0.120 K 0.105 null 0.092±0.021  lag4 obs 0.139 K 0.091  lag3 obs 0.098 K 0.089 null 0.090
+Yeast PPI            top25% k*=8 hubs=37 mass=0.20 lag2 obs 0.295 K 0.214 null 0.206±0.017  lag4 obs 0.260 K 0.199  lag3 obs 0.231 K 0.197 null 0.198
+Yeast PPI            top50% k*=5 hubs=130 mass=0.44 lag2 obs 0.524 K 0.456 null 0.451±0.012  lag4 obs 0.491 K 0.445  lag3 obs 0.487 K 0.445 null 0.444

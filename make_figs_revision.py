@@ -298,27 +298,21 @@ def extra_tables():
         rows.append(f"{r['name']} & {c['n']} & {r['mean_degree']:.1f} & ${o['nb'][1]:.2f}$ & {o['transitivity']:.2f} & "
                     + cells + f" & {nullabs:.3f} & {inf['nb']['T_global']:.0f} & {pcell(inf['nb']['p_global'])}" + r"\\")
     open(os.path.join(TAB, "tab_real_rows.tex"), "w").write("\n".join(rows) + "\n")
-    # 2.5K table: beta = 1 unless the class triangle counts drift by more than 5%, then beta = 5
-    p1 = os.path.join(RES, "null25k_beta1.json"); p5 = os.path.join(RES, "null25k.json")
-    if os.path.exists(p1) and os.path.exists(p5):
-        A1, A5 = json.load(open(p1)), json.load(open(p5))
-        rows = []; summ = {}
+    # soft 2.5K table: beta = 5 in the main columns, global p at beta = 1, 2, 5
+    paths = {bb: os.path.join(RES, f"null25k_b{bb}.json") for bb in (1, 2, 5)}
+    if all(os.path.exists(v) for v in paths.values()):
+        A = {bb: json.load(open(v)) for bb, v in paths.items()}
+        rows = []
         for r in D:
             nme = r["name"]
-            if nme not in A5:
+            if nme not in A[5]:
                 continue
-            R = A1[nme] if (nme in A1 and A1[nme]["rel_dev_T_mean"] <= 0.05) else A5[nme]
-            bet = 1 if R is A1.get(nme) else 5
-            nm25 = R["null_delta_mean"]; dl = R["delta"]; inf = R["inference"]
-            rows.append(f"{nme} & {bet} & {100*R['rel_dev_T_mean']:.1f} & {np.mean(R['overlap']):.2f} & "
-                        + " & ".join(f"${dl[t]:.3f}$" for t in range(2, 6)) + " & "
-                        + " & ".join(f"${nm25[t-2]:.3f}$" for t in range(2, 6))
-                        + f" & {pcell(inf['p_global'], 199)}" + r"\\")
-            summ[nme] = dict(beta=bet, p=inf["p_global"], overlap=float(np.mean(R["overlap"])), dev=R["rel_dev_T_mean"])
+            R = A[5][nme]; nm25 = R["null_delta_mean"]; dl = R["delta"]
+            rows.append(f"{nme} & {R['triangles']} & {np.mean(R['overlap']):.2f} & {100*R['max_class_rel_dev_mean']:.1f} & "
+                        + " & ".join(f"${dl[t]:.3f}$" for t in range(2, 5)) + " & "
+                        + " & ".join(f"${nm25[t-2]:.3f}$" for t in range(2, 5)) + " & "
+                        + " & ".join(pcell(A[bb][nme]["inference"]["p_global"], 199) for bb in (1, 2, 5)) + r"\\")
         open(os.path.join(TAB, "tab_null25_rows.tex"), "w").write("\n".join(rows) + "\n")
-        print("2.5K summary:")
-        for k, v in summ.items():
-            print(f"  {k:22s} beta {v['beta']} dev {100*v['dev']:.1f}% overlap {v['overlap']:.2f} p {v['p']:.3f}")
 
 
 if __name__ == "__main__":
