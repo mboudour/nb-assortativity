@@ -421,17 +421,20 @@ def mc_inference(obs, null, lags):
     p = np.sum(S >= S[0] - 1e-12, axis=0) / (B + 1)
     T = S.max(1)
     p_global = float(np.sum(T >= T[0] - 1e-12) / (B + 1))
-    # simultaneous envelope: 95% quantile of the null graphs' max-over-lags scores,
-    # each scaled by the null mean and s.d. (descriptive; the tests use the pooled scores)
-    c95 = None
+    # pooled-scale cutoff: 95% quantile of the null graphs' max-over-lags pooled scores
+    # (on the scale of T_sym; not used for the envelope)
+    c95_pooled = float(np.quantile(T[1:], 0.95))
     # plug-in (first-round) versions
     pp = (1 + np.sum(np.abs(X - mu) >= np.abs(obs - mu) - 1e-15, axis=0)) / (B + 1)
     Zn = np.abs((X - mu) / sd_safe).max(1)
     Tobs = float(np.abs(z).max())
     pg_plug = (1 + np.sum(Zn >= Tobs - 1e-12)) / (B + 1)
+    # simultaneous envelope (Appendix C): null mean +/- c95 * null s.d., where c95 is the
+    # 95% quantile of the null graphs' max-over-lags scores scaled by the null mean and
+    # s.d. only (descriptive; the tests use the pooled scores)
     c95 = float(np.quantile(Zn, 0.95))
     return dict(null_mean=mu.tolist(), null_sd=sd.tolist(), z=z.tolist(), p=p.tolist(),
-                T_global=Tobs, T_sym=float(T[0]), p_global=p_global, c95=c95, B=int(B),
+                T_global=Tobs, T_sym=float(T[0]), p_global=p_global, c95=c95, c95_pooled=c95_pooled, B=int(B),
                 q025=np.quantile(X, 0.025, axis=0).tolist(),
                 q975=np.quantile(X, 0.975, axis=0).tolist(),
                 plugin=dict(p=pp.tolist(), p_global=float(pg_plug), c95=float(np.quantile(Zn, 0.95))))

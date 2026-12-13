@@ -1,4 +1,4 @@
-# nb-assortativity
+# Code and data for "Non-backtracking assortativity in unimodular random networks"
 
 All walk statistics are exact functions of a finite graph (no sampled walks). The
 randomness comes only from the graph generators, the null-model Markov chain and,
@@ -73,6 +73,7 @@ experiments about one hour.
 | `exp_25k.py --beta=1`, `--beta=2`, `--beta=5` | soft-constrained 2.5K ensemble (JDM fixed, class triangle counts penalised) at three penalties (Table 3) |
 | `seedcheck.py` | first-round check: independent streams reproduce the null means |
 | `compare_v1_v2.py` | first-round (overlapping streams, plug-in scores) versus final calibration; Holm adjustment |
+| `reconcile_c95.py` | sets the stored `c95` in cached result files to the null-only envelope cutoff of Appendix C and keeps the pooled-scale cutoff as `c95_pooled` (no simulation; idempotent) |
 | `update_tables.py` | writes the generated table rows into paper1.tex |
 
 Legacy files from the first version (`experiments2.py`, `experiments2_figs.py`, `results/results2.json`,
@@ -106,7 +107,3 @@ the memory-bound figure.
 | Yeast PPI | hyp/data/edges/bio-yeast.edges | 61cf2c6c55b90fa807da9cffdfcc986ab2c9c41f39f49be52554181ce8de4bc6 |
 | Human diseasome | hyp/data/edges/bio-diseasome.edges | c6f7e0846e0547b5eec989e0f8dff58f66acc4dd86c0af3e0c644981f6a4d80c |
 | Adjective--noun | hyp/data/edges/network datasets/adjnoun.gml.edges | e2a29f6a6393a55cce27c21280c22a8c9553e0ccbcd104b692e39f002913b2fb |
-
-## License
-
-MIT (see `LICENSE`). The data sets are not redistributed here; they remain under the terms of their original sources.
