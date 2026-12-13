@@ -108,3 +108,7 @@ the memory-bound figure.
 ## License
 
 MIT (see `LICENSE`). The data sets are not redistributed here; they remain under the terms of their original sources.
+
+## License
+
+MIT (see `LICENSE`). The data sets are not redistributed here; they remain under the terms of their original sources.
