@@ -1,0 +1,18 @@
+== correlated: 2000000 walks
+ t=2: max |z| over joint-degree cells = 1.16;  r_t MC = 0.3513, exact = 0.3508  [formula]
+ t=3: max |z| over joint-degree cells = 1.58;  r_t MC = -0.0118, exact = -0.0122  [formula]
+ t=4: max |z| over joint-degree cells = 1.18;  r_t MC = 0.1997, exact = 0.1994  [formula]
+ t=5: max |z| over joint-degree cells = 1.42;  r_t MC = -0.0047, exact = -0.0043  [shape expansion]
+ t=6: max |z| over joint-degree cells = 1.02;  r_t MC = 0.1311, exact = 0.1317  [shape expansion]
+== with leaves: 2000000 walks
+ t=2: max |z| over joint-degree cells = 1.92;  r_t MC = 0.4347, exact = 0.4349  [formula]
+ t=3: max |z| over joint-degree cells = 1.34;  r_t MC = 0.0449, exact = 0.0451  [formula]
+ t=4: max |z| over joint-degree cells = 1.84;  r_t MC = 0.2939, exact = 0.2943  [formula]
+ t=5: max |z| over joint-degree cells = 1.83;  r_t MC = 0.0664, exact = 0.0679  [shape expansion]
+ t=6: max |z| over joint-degree cells = 1.34;  r_t MC = 0.2345, exact = 0.2343  [shape expansion]
+== neutral: 2000000 walks
+ t=2: max |z| over joint-degree cells = 1.70;  r_t MC = 0.3338, exact = 0.3333  [formula]
+ t=3: max |z| over joint-degree cells = 1.35;  r_t MC = 0.0172, exact = 0.0171  [formula]
+ t=4: max |z| over joint-degree cells = 0.99;  r_t MC = 0.1846, exact = 0.1842  [formula]
+ t=5: max |z| over joint-degree cells = 1.14;  r_t MC = 0.0169, exact = 0.0171  [shape expansion]
+ t=6: max |z| over joint-degree cells = 0.87;  r_t MC = 0.1190, exact = 0.1198  [shape expansion]
